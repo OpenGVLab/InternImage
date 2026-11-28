@@ -167,7 +167,7 @@ Prepare datasets according to the guidelines in [MMDetection v2.28.1](https://gi
 To evaluate our `InternImage` on COCO val, run:
 
 ```bash
-sh dist_test.sh <config-file> <checkpoint> <gpu-num> --eval bbox segm
+bash dist_test.sh <config-file> <checkpoint> <gpu-num> --eval bbox segm
 ```
 
 For example, to evaluate the `InternImage-T` with a single GPU:
@@ -179,7 +179,7 @@ python test.py configs/coco/mask_rcnn_internimage_t_fpn_1x_coco.py pretrained/ma
 For example, to evaluate the `InternImage-B` with a single node with 8 GPUs:
 
 ```bash
-sh dist_test.sh configs/coco/mask_rcnn_internimage_b_fpn_1x_coco.py pretrained/mask_rcnn_internimage_b_fpn_1x_coco.py 8 --eval bbox segm
+bash dist_test.sh configs/coco/mask_rcnn_internimage_b_fpn_1x_coco.py pretrained/mask_rcnn_internimage_b_fpn_1x_coco.pth 8 --eval bbox segm
 ```
 
 ## Training
